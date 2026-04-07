@@ -1,0 +1,25 @@
+{
+  "name": "playwright-create-github-app",
+  "version": "1.0.0",
+  "description": "Playwright automation for creating GitHub Apps",
+  "main": "src/create-github-app.js",
+  "scripts": {
+    "create": "node src/create-github-app.js",
+    "create:config": "node src/create-github-app.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/orielz/playwright-create-github-app.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/orielz/playwright-create-github-app/issues"
+  },
+  "homepage": "https://github.com/orielz/playwright-create-github-app#readme",
+  "dependencies": {
+    "@playwright/test": "^1.59.1",
+    "playwright": "^1.59.1"
+  }
+}

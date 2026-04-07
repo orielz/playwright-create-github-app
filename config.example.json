@@ -1,0 +1,58 @@
+[
+  {
+    "orgName": "your-org",
+    "appName": "YourApp-Production",
+    "description": "Your app description",
+    "homepageUrl": "https://github.com/your-org/your-repo",
+    "webhookUrl": "https://your-webhook-url.com/webhook",
+    "webhookSecret": "your-secret",
+    "permissions": {
+      "repository": {
+        "contents": "read",
+        "pull_requests": "read_write",
+        "issues": "read_write",
+        "checks": "read_write",
+        "metadata": "read",
+        "statuses": "read_write"
+      },
+      "organization": {
+        "members": "read"
+      }
+    },
+    "events": [
+      "pull_request",
+      "push",
+      "issue_comment",
+      "check_run",
+      "check_suite"
+    ]
+  },
+  {
+    "orgName": "your-org",
+    "appName": "YourApp-Staging",
+    "description": "Staging environment app",
+    "homepageUrl": "https://github.com/your-org/your-repo",
+    "webhookUrl": "https://staging.your-webhook-url.com/webhook",
+    "webhookSecret": "your-staging-secret",
+    "permissions": {
+      "repository": {
+        "contents": "read",
+        "pull_requests": "read_write",
+        "issues": "read_write",
+        "checks": "read_write",
+        "metadata": "read",
+        "statuses": "read_write"
+      },
+      "organization": {
+        "members": "read"
+      }
+    },
+    "events": [
+      "pull_request",
+      "push",
+      "issue_comment",
+      "check_run",
+      "check_suite"
+    ]
+  }
+]

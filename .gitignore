@@ -1,0 +1,5 @@
+node_modules/
+config.json
+test-results/
+playwright-report/
+storage-state.json
